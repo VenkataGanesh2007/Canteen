@@ -3,8 +3,9 @@ let btn = document.querySelectorAll(".add")
 let question = document.getElementById("question");
 let cancel = document.getElementById("cancel")
 let confirm =  document.getElementById("confirm")
-let notify = document.getElementById("notify")
-
+let notify = document.getElementById("notify");
+let items = document.getElementById("no");
+let cart  = {}
 
 btn.forEach(button =>{
     button.addEventListener("click",()=>{
@@ -24,7 +25,7 @@ confirm.addEventListener("click",()=>{
     notify.classList.add("active");
     setTimeout(()=>{
         notify.classList.remove("active")
-    },3000)
+    },2000)
 
 })
 
