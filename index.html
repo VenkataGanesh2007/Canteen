@@ -8,6 +8,9 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     </head>
     <body>
+        <div class="notification" id = "notify">
+            <p style="color: green;">&#10004; Added to Card Successfully.</p>
+        </div>
         <header>
             <nav>
                 <div class="title">
@@ -20,19 +23,203 @@
                     </form>
                 </div>
                 <div class="cart" title="cart">
-                    <i class="fa-solid fa-bag-shopping"></i>
+                    <a href="cart.html" target="_blank" style="color: #3F2010;"><i class="fa-solid fa-bag-shopping"></i></a>
                 </div>
             </nav>
         </header>
-        <section>
+
+        
+        <section id="poster">
             <div class="hero-text">
                 <h1>Your Cravings Our Responsibility.</h1>
                 <p>Ask your Soul , feel the auroma and taste the food.</p>
             </div>
-            <img src="dosa.png" alt="Dosa image" height="300">
+            <img src="images/dosa.png" alt="Dosa image" height="300" >
         </section>
+
+
+        <h1 style="color: gray;font-size: 40pt;text-align: center;"> Our Menu</h1>
         <main>
-            
+            <div class="row">
+                <div class="card">
+                    <img src="images/dosa.png" alt="dosa" height="300" width="auto">
+                    <hr>
+                    <div >
+                        <div class="price">
+                            <h3>Dosa</h3>
+                            <h3>&#8377;30</h3>
+                        </div>
+                        <button class="add" value="Dosa">Add Item</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/idly.png" alt="idly" height="300" width="auto">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>Idly</h3>
+                            <h3>&#8377;30</h3>
+                        </div>
+                        <button class="add" value="Idly">Add Item</button>
+                    </div>
+                    
+                </div>
+                <div class="card">
+                    <img src="images/upma.png" alt="upma" height="300" width="auto">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>Upma</h3>
+                            <h3>&#8377;50</h3>
+                        </div>
+                        <button class="add" value="Upma">Add Item</button>
+                    </div>
+                </div>
+                
+            </div>
+
+
+            <div class="row">
+                <div class="card">
+                    <img src="images/vada.png" alt="vada" height="300" width="auto">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>Vada</h3>
+                            <h3>&#8377;40</h3>
+                        </div>
+                        
+                        <button class="add" value="Vada">Add Item</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/friedrice.png" alt="friedrice" height="300" width="auto">
+                    <hr>
+                    <div>
+                        <div  class="price">
+                            <h3>Chicken Fried Rice</h3>
+                            <h3>&#8377;60</h3>
+                        </div>
+                        <button class="add" value="Fried Rice">Add Item</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/noodles.png" alt="noodles" height="300" width="auto">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>Chicken Noodles</h3>
+                            <h3>&#8377;60</h3>
+                        </div>
+                        <button class="add" value="Noodles">Add Item</button>
+                    </div>
+                    
+                </div>
+                
+            </div>
+
+
+            <div class="row">
+                <div class="card">
+                    <img src="images/biryani (2).png" alt="dosa" height="300" width="auto">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>Biryani</h3>
+                            <h3>&#8377;130</h3>
+                        </div>
+                        <button class="add" value="biryani">Add Item</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/sprite.png" alt="sprite" height="300px"> 
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>Sprite 250ml</h3>
+                            <h3>&#8377;25</h3>
+                        </div>
+                        <button class="add" value="Sprite 250ml">Add Item</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/thumbsup.png" alt="thumbsup" height="300px">
+                    <hr>
+                    <div>
+                        <div  class="price">
+                            <h3>Thumbs Up 250ml</h3>
+                            <h3>&#8377;25</h3>
+                        </div>
+                        <button class="add" value="Thumbs Up 250ml">Add Item</button>
+                    </div>
+                </div>
+                
+            </div>
+
+
+            <div class="row">
+                <div class="card">
+                    <img src="images/7up.png" alt="7up" height="300px">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>7 Up 250ml</h3>
+                            <h3>&#8377;25</h3>
+                        </div>
+                        <button class="add" value="7 Up 250ml">Add Item</button>
+                    </div>
+                    
+                </div>
+                <div class="card">
+                    <img src="images/icecream.png" alt="icecream" height="300px">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>Ice Cream</h3>
+                            <h3>&#8377;40</h3>
+                        </div>
+                        
+                        <button class="add" value="Ice Cream">Add Item</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="images/coffee.png" alt="coffee" height="300px">
+                    <hr>
+                    <div>
+                        <div class="price">
+                            <h3>coffee</h3>
+                            <h3>&#8377;10</h3>
+                        </div>
+                        
+                        <button class="add" value="Coffee">Add Item</button>
+                    </div>
+                </div>
+            </div>
         </main>
+        <div class="over-lay" id="card">
+            <div class="pop-up">
+                <h3 id="question"></h3>
+                <form class=".form">
+                    <input type="number" min="1" max="10" value="1" step="1" style="border: 1px solid gray; border-radius: 10px;
+                    padding: 10px;">
+                </form>
+                <div class="pop-ups">
+                        <button id="cancel" style="border: 1px solid #3F2010;">cancel</button>
+                        <button id ="confirm" style="background-color: #3F2010; color: white;">Add Item</button>
+                </div>
+            </div>
+            
+        </div>
+
+        <footer >
+            <hr>
+            <p>Canteen @ 2026 . all rights reserved</p>
+            <p>Designed by Venkata Ganesh Dulla</p>
+        </footer>
+        <script src="cateen.js">
+            
+        </script>
     </body>
 </html>
+
+
