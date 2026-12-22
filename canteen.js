@@ -5,13 +5,30 @@ let cancel = document.getElementById("cancel")
 let confirm =  document.getElementById("confirm")
 let notify = document.getElementById("notify");
 let items = document.getElementById("no");
-let cart  = {}
+let cartBtn = document.getElementById("cart");
+let cart  = {
+    "Dosa" : 0,
+    "Idly" : 0,
+    "Upma" : 0,
+    "Vada" : 0,
+    "Chicken Fried Rice" : 0,
+    "Chicken Noodles" : 0,
+    "Biryani" : 0,
+    "Sprite 250ml"  : 0,
+    "Thumbs Up 250ml" : 0,
+    "7 Up 250ml"  : 0,
+    "Ice Cream"  : 0,
+    "Coffee"  : 0
+}
+let item;
+
 
 btn.forEach(button =>{
     button.addEventListener("click",()=>{
-        let item = button.value;
+        item = button.value;
         card.style.display = "flex"
         question.textContent = "How many " + item + "'s ?"
+        
 
     })
 })
@@ -22,11 +39,22 @@ cancel.addEventListener("click",()=>{
 
 confirm.addEventListener("click",()=>{
     card.style.display ="none";
-    notify.classList.add("active");
+    if(Number(items.value) > 0){
+        notify.classList.add("active");
     setTimeout(()=>{
         notify.classList.remove("active")
-    },2000)
-
+    },2000);
+    cart[item] = cart[item] + Number(items.value);
+    localStorage.setItem("cart",JSON.stringify(cart));
+    }
 })
+
+
+
+
+
+
+
+
 
 

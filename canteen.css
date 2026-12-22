@@ -4,9 +4,11 @@ html{
 }
 
 body{
+    display: flex;
+    flex-direction: column;
     background-color: 	#FFFFFF;
     /* display: flex; */
-    min-height: 100vw;
+    min-height: 100vh;
     margin: 0;
     font-family: 'Inter',sans-serif;
     color: black;
@@ -286,4 +288,66 @@ footer{
 }
 footer p{
     margin-top: 0;
+}
+
+.items{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+.items .cards{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 10px 0 10px;
+    background-color: #3F2010;
+    border: none;
+    border-radius: 10px;
+    /* max-width: 500px; */
+}
+
+.items > .cards{
+    flex: 0 0 calc((100% - 40px) / 4);
+    box-sizing: border-box;
+}
+.not-find{
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.low{
+    display: flex;
+}
+
+.descript{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+h1{
+    color: #FFFFFF;
+}
+
+.checkout{
+    display: flex;
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* position: fixed;
+    bottom: 20%;
+    width: 100%; */
+}
+#order{
+    width: 100%;
+    padding: 15px;
 }
