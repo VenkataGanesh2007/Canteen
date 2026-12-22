@@ -4,6 +4,10 @@ let billAmt = 0;
 let find = document.getElementById("not-find");
 let list = document.getElementById("items");
 let bill = document.getElementById("bill");
+let order = document.getElementById("order");
+let card = document.getElementById("card");
+let box = document.getElementById("box");
+let back = document.getElementById("back")
 let menu = {
     "Dosa" : 30,
     "Idly" : 30,
@@ -48,3 +52,16 @@ else{
         }
     })
 }
+
+order.addEventListener("click",()=>{
+    let name = prompt("What's your name?");
+    if(name !== null){
+        box.textContent = "Thank You " + name 
+        card.style.display = "flex"
+    }
+    
+})
+
+back.addEventListener("click",()=>{
+    card.style.display = "none"
+})
