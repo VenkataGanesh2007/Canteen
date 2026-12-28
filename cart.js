@@ -84,7 +84,11 @@ else{
     bill.textContent = "₹" + billAmt
     let gstAmt = billAmt * (0.18);
     gst.textContent = "₹" + Math.round(gstAmt)
-    tbill.textContent = "₹" + Math.round(gstAmt + billAmt)
+    let counter = new countUp.CountUp("tbill",(billAmt+gstAmt),{
+        duration:3,
+        prefix:"₹"
+    });
+    counter.start();
     }
     
 
@@ -102,4 +106,6 @@ order.addEventListener("click",()=>{
 back.addEventListener("click",()=>{
     card.style.display = "none"
 })
+
+
 
