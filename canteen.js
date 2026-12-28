@@ -6,6 +6,7 @@ let confirm =  document.getElementById("confirm")
 let notify = document.getElementById("notify");
 let items = document.getElementById("no");
 let cartBtn = document.getElementById("cart");
+
 let cart  = {
     "Dosa" : 0,
     "Idly" : 0,
@@ -49,6 +50,14 @@ confirm.addEventListener("click",()=>{
     }
 })
 
+let type = new Typewriter("#Hero",{
+    strings:["Your Cravings Our Responsiblity."],
+    autoStart :true,
+    keepLastString : true,
+    loop: false,
+    delay:50,
+   
+});
 
 
 

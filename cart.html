@@ -4,7 +4,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="canteen.css">
+        <link rel="stylesheet" href="cart.css">
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     </head>
     <body>
@@ -29,8 +29,21 @@
                 <h1 style="color: gray; font-size: 50pt;">Cart is empty !</h1>
             </div>
         </div>
-        <div class="checkout">
-            <h1 id ="bill" style="color: gray; font-size: 30pt;"></h1>
+        <div class="checkout" id="checkout">
+            <h1>Order Summary</h1>
+            <div class="price">
+                <h3>SubTotal</h3>
+                <h3 id ="bill" style="color: gray;"></h3>
+            </div>
+            <diV class="price">
+                <h3>GST</h3>
+                <h3 id ="gst" style="color: gray;"></h3>
+            </diV>
+            <hr>
+            <div class="price">
+                <h3>Total Payble</h3>
+                <h3 id ="tbill" style="color: gray;"></h3>
+            </div>
             <button id="order" style="color: #ffffff; background-color: #3F2010;">Order Now</button>
         </div>
         <div class="over-lay" id="card">

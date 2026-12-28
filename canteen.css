@@ -116,6 +116,8 @@ section{
     overflow: hidden;
     /* background-color: #493323; */
     /* isolation: isolate; */
+    width: 600px;
+    padding-left: 30px;
 }
 
 .hero-text::before{
@@ -181,16 +183,22 @@ main .row{
     justify-content: center;
     flex: 1;
     border: none;
+    width: auto;
     border-radius: 10px;
-    padding: 30px;
+    /* padding: 30px; */
     box-shadow: 0px 2px 10px black;
     background-color: #58260d;
 }
 
-
+.row .card img{
+    border: none;
+    border-radius: 10px 10px 0 0;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+}
 
 .row .card div{
-    
+    padding:10px;
    color: #FFFFFF;
 
 }
