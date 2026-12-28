@@ -6,6 +6,9 @@ let confirm =  document.getElementById("confirm")
 let notify = document.getElementById("notify");
 let items = document.getElementById("no");
 let cartBtn = document.getElementById("cart");
+let form = document.getElementById("form")
+let search = document.getElementById("search");
+let result = document.getElementById("result")
 
 let cart  = {
     "Dosa" : 0,
@@ -59,6 +62,38 @@ let type = new Typewriter("#Hero",{
    
 });
 
+form.addEventListener("submit",(event)=>{
+    event.preventDefault();
+    let name = search.value.trim();
+    if(name in cart){
+        result.classList.add("show");
+        let a = document.createElement("a");
+        a.href = "#" + name;
+        a.textContent = name;
+        result.append(a);
+        a.style.textDecoration = "none"
+        setTimeout(() => {
+            result.style.display ="none";
+            location.reload()
+        }, 3000);
+    }
+    else{
+        gsap.from("#search-bar",
+            {
+                x : 10,
+                duration:0.1,
+                repeat:2,
+                yoyo : true,
+                ease :"power1.out"
+
+            }
+        )
+        navigator.vibrate(200)
+    }
+    
+
+
+})
 
 
 

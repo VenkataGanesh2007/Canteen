@@ -37,7 +37,12 @@ else{
     Object.entries(savedCart).forEach(([key,value])=>{
         total += value
     });
-    Object.entries(savedCart).forEach(([key,value])=>{
+    if(total === 0){
+        find.classList.add("low")
+        checkout.style.display = "none"
+    }
+    else {
+        Object.entries(savedCart).forEach(([key,value])=>{
         if(value !==0){
             let div = document.createElement ("div");
             let div2 = document.createElement("div");
@@ -61,8 +66,14 @@ else{
             list.append(div);
             billAmt += (value *menu[key]);
             remove.addEventListener("click",()=>{
-                delete savedCart[remove.value]        
-                localStorage.setItem("savedCart",JSON.stringify(savedCart));
+                savedCart[remove.value] -= 1
+                if(savedCart[remove.value] === 0){
+                    delete savedCart[remove.value]
+                    div.remove();
+                }       
+                localStorage.setItem("cart",JSON.stringify(savedCart));
+                location.reload()
+                
                
             })
             
@@ -74,6 +85,8 @@ else{
     let gstAmt = billAmt * (0.18);
     gst.textContent = "₹" + Math.round(gstAmt)
     tbill.textContent = "₹" + Math.round(gstAmt + billAmt)
+    }
+    
 
 }
 

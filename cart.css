@@ -235,3 +235,13 @@ footer{
     text-align: center;
     color: gray;
 }
+
+#back{
+    border: none;
+    background-color: #493323;
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
