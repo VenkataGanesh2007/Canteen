@@ -72,10 +72,11 @@ form.addEventListener("submit",(event)=>{
         a.textContent = name;
         result.append(a);
         a.style.textDecoration = "none"
-        setTimeout(() => {
-            result.style.display ="none";
-            location.reload()
-        }, 3000);
+        a.id ="temp"
+        temp.addEventListener("click",()=>{
+            result.style.display ="none"
+        })
+        
     }
     else{
         gsap.from("#search-bar",
@@ -89,6 +90,7 @@ form.addEventListener("submit",(event)=>{
             }
         )
         navigator.vibrate(200)
+        
     }
     
 
